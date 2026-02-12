@@ -1,0 +1,21 @@
+{
+  "name": "pi-bitbucket",
+  "version": "1.0.0",
+  "description": "Bitbucket REST API tools for Pi coding agent",
+  "keywords": ["pi-package", "bitbucket", "atlassian"],
+  "license": "MIT",
+  "author": "Shivang Raina",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shivangraina/pi-bitbucket"
+  },
+  "pi": {
+    "extensions": ["./extensions"]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-tui": "*",
+    "@sinclair/typebox": "*"
+  }
+}
